@@ -66,6 +66,7 @@ Story-first generators that produce narrated or captioned videos rather than act
 - [Elser AI](https://www.elser.ai/anime) — AI anime and movie generator that turns a story idea or script into styled animated shorts, drama episodes and trailers with voiceover.
 - [Faceless.so](https://faceless.so/) — Faceless video automation that writes, voices, edits and auto-posts niche story and fact videos as scheduled series.
 - [MagicLight](https://magiclight.ai/) — Story-to-video platform that turns a story or script into a long-form animated or realistic video with recurring characters, voiceover and lip sync.
+- [Maestro](https://studio.acedata.cloud/maestro) — Turns a brief into a narrated, captioned video through a metered service that [returns one rendered video per task](https://github.com/AceDataCloud/MaestroMCP#production-contract).
 - [Mootion](https://www.mootion.com/) — AI storytelling video generator that turns prompts, scripts, audio or links into multi-scene narrative videos with consistent characters, voiceover and 3D camera control.
 - [OiiOii](https://www.oiioii.ai/) — Multi-agent AI animation platform where seven role agents write, design, animate, edit and score animated shorts and episodic shorts from a prompt.
 - [Revid AI](https://www.revid.ai/) — Text/URL-to-video generator for short-form and multi-minute faceless videos, including manga-style story videos and an animated series showcase.
